@@ -1,0 +1,13 @@
+pymupdf==1.28.2
+streamlit==1.65.0
+chromadb
+sentence-transformers
+langchain==1.4.3
+langchain-community
+langchain-openai==1.4.3
+langchain-google-genai
+langgraph
+langchain-text-splitters
+openai
+python-dotenv==1.2.4
+tiktoken
